@@ -100,6 +100,13 @@ equipment_groups:
         link:
           name: 详情
           url: https://www.harmankardon.com/home-audio/AURA-STUDIO-5.html
+      - name: Shokz OpenRun Pro 2s
+        detail: 红白配色基普乔格联名款
+        desc: 之前尝试的各种耳机（入耳式、夹耳式等）在长时间佩戴下都会有不适感，在GPT的推荐下尝试了这一款后挂式骨传导耳机，长时间佩戴舒适度高，音质也不错，续航时间方面，基本戴一整个白天没什么问题，充电很快。另外，戴着这款耳机即便在听歌也不会影响和其他人的交流，非常有意思。
+        cover: https://blogfiles.oss.fyz666.xyz/webp/aa978b67-b62b-4cd3-9e68-61ed69eb73fd.webp
+        link:
+          name: 详情
+          url: https://www.shokz.com.cn/OpenRunPro2s
   - class_name: 网络与服务
     class_desc: 家庭网络与本地服务部署设备    
     equipment_list:
