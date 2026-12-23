@@ -7,3 +7,4 @@ public/
 /*.code-workspace
 ignores
 .vscode/
+.DS_Store
