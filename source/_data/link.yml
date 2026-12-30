@@ -73,6 +73,15 @@ link_groups:
         avatar: https://blogfiles.oss.fyz666.xyz/jpg/f7927d64-e71e-4206-9d62-f2878a1904a5.jpg
         descr: 开放拥抱世界，经验记录思考，乐于分享新知。
         feed: https://cpumind.com/feed/
+      - name: 二毛
+        link: https://www.ermao.net/
+        avatar: https://blogfiles.oss.fyz666.xyz/svg/f84145c7-0e3b-47d3-8292-a7294d85d31e.svg
+        descr: 老老实实的二毛，从不胡说八道。
+      - name: 楠神的blog
+        link: https://blog.83955506.xyz
+        avatar: https://blogfiles.oss.fyz666.xyz/jpeg/7ec71f47-fa57-4174-a628-8e9a6d6f1e4b.jpeg
+        descr: 分享羊毛电商个人感悟，网络上的一隅
+        feed: https://blog.83955506.xyz/atom.xml
 
   - class_name: 一些大佬
     class_desc: (Dalao们，顺序不分先后) 向大佬们学习！
